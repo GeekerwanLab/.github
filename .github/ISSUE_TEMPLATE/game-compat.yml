@@ -1,0 +1,63 @@
+name: "Game Compatibility / Performance Report"
+description: Report launch, rendering, audio, crash, or performance issues for a Windows or native macOS game
+title: "[Game] <Game Name> (<Steam AppID / Store>): <Short summary>"
+labels: ["type/game-compat", "status/needs-triage"]
+body:
+  - type: input
+    id: game
+    attributes:
+      label: Game Title & Store / AppID
+      description: Specify the game name, platform (Windows Steam / EA / GOG / Native Mac Steam), and AppID
+      placeholder: "e.g., Titanfall 2 (Windows Steam, AppID 1237970)"
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Device Model, iOS/iPadOS Version & GLaDiOS Build
+      placeholder: "e.g., iPhone 18 Pro / iOS 27.0 / v0.1.1023-gladios01"
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Failure / Issue Stage
+      options:
+        - Installation / Launcher
+        - Black screen / Splash hang
+        - Shader compilation / Level loading
+        - In-game crash / OOM (Jetsam)
+        - Visual glitch (artifacts / brightness / HDR / flicker)
+        - Audio issue (silent / crackling / stutter)
+        - Controller / Keyboard / Touch input
+        - Low FPS / Thermal throttling / Frame pacing
+    validations:
+      required: true
+  - type: input
+    id: graphics
+    attributes:
+      label: Graphics Backend & Key Settings
+      description: List DXMT / KosmicKrisp / MoltenVK / Metal 3 or 4 / MetalFX / resolution / custom env overrides
+      placeholder: "e.g., DXMT + Metal 3, 720p, default env"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Steps to Reproduce & Observed Behavior
+      description: Describe trigger conditions, frequency, and observed metrics (FPS, peak RAM, etc.)
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Redacted Log Excerpt
+      description: Paste relevant error logs (remove UDIDs, Apple IDs, credentials, and local paths)
+      render: text
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy & Redaction Confirmation
+      options:
+        - label: I confirm that all logs and screenshots exclude UDIDs, serial numbers, Apple IDs, certificate hashes, pairing files, and store credentials
+          required: true

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: GLaDiOS Official Website & Agent Skill
+    url: https://www.gladios.org
+    about: Official landing page, multi-platform installation guide, and Emulator Performance Triage Agent Skill.
+  - name: GLaDiOS Deployment & JIT Guide
+    url: https://github.com/GeekerwanLab/GLaDiOS/blob/main/Docs/%E9%83%A8%E7%BD%B2.md
+    about: Setup, signing, JIT/VPN troubleshooting, and installation instructions.
+  - name: Main Issue Tracker (GeekerwanLab/GLaDiOS)
+    url: https://github.com/GeekerwanLab/GLaDiOS/issues
+    about: Please file all game compatibility reports and general bugs in the main GLaDiOS repo.

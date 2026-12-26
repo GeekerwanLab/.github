@@ -1,0 +1,31 @@
+name: "Dependency Upgrade / License Audit"
+description: Track upstream synchronization, dependency upgrades, or license compliance reviews
+title: "[Dep] <Dependency> <Old Version -> New Version>"
+labels: ["type/build-ci", "type/legal-license", "status/needs-triage"]
+body:
+  - type: input
+    id: dep
+    attributes:
+      label: Target Dependency & Repository
+      placeholder: "e.g., GeekerwanLab/mesa-kosmickrisp"
+    validations:
+      required: true
+  - type: input
+    id: upstream
+    attributes:
+      label: Upstream Reference (Commit / Tag / PR URL)
+    validations:
+      required: true
+  - type: textarea
+    id: license_check
+    attributes:
+      label: License Audit
+      description: Confirm whether upstream license changed and verify compatibility with GPL-3.0 + Converter Exception or MIT/Apache boundaries
+    validations:
+      required: true
+  - type: textarea
+    id: test_plan
+    attributes:
+      label: Impact Scope & Regression Test Plan
+    validations:
+      required: true

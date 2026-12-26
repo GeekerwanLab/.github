@@ -1,0 +1,31 @@
+name: "Feature Request / RFC"
+description: Propose a new feature, architectural change, or cross-repository improvement
+title: "[RFC] <Module>: <Short summary>"
+labels: ["type/feature", "status/needs-triage"]
+body:
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Problem Statement & Motivation
+    validations:
+      required: true
+  - type: textarea
+    id: design
+    attributes:
+      label: Proposed Design & Affected Repositories
+      description: List all GeekerwanLab repositories involved and any interface/lockfile changes
+    validations:
+      required: true
+  - type: textarea
+    id: external_deps
+    attributes:
+      label: New External Dependencies
+      description: If introducing any external dependency, specify upstream URL, pinned revision, and license; otherwise write "None"
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification Plan
+    validations:
+      required: true

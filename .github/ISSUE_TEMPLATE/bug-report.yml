@@ -1,0 +1,54 @@
+name: "Bug Report"
+description: Report a defect in the App UI, build scripts, signing/JIT deployment, or underlying runtime
+title: "[Bug] <Module>: <Short summary>"
+labels: ["type/bug", "status/needs-triage"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected Area
+      options:
+        - area/app-ui (App / Core / SwiftUI / Input / Localization)
+        - area/deploy-jit (Install / Signing / JIT / VPN)
+        - area/bcd-base (Madeira / D3D12 / MetalFX / Launcher)
+        - area/wine (Wine / WASAPI / wineserver)
+        - area/fex (FEX-Emu / ARM64EC / WoW64)
+        - area/dxmt (DXMT / D3D11 / D3D9 / HDR10)
+        - area/kosmickrisp (Mesa KosmicKrisp / OSMesa)
+        - area/moltenvk (MoltenVK)
+        - area/dxc (DirectXShaderCompiler)
+        - area/mac-runtime (MacLab / Tolkara / Unity Mono)
+        - type/build-ci (Build scripts / deps.lock.json / CI)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Build / Commit & Environment
+      placeholder: "e.g., main @ 2c7bc7d / macOS 26.x / iPhone 18 Pro"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: Expected vs Actual Behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Minimal Redacted Logs
+      render: text
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy Confirmation
+      options:
+        - label: I confirm no personal identifiers, UDIDs, certificates, or credentials are included
+          required: true

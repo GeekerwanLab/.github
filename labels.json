@@ -1,0 +1,132 @@
+[
+  {
+    "name": "type/bug",
+    "color": "d73a4a",
+    "description": "Crash, rendering glitch, audio stutter, or functional defect"
+  },
+  {
+    "name": "type/game-compat",
+    "color": "fbca04",
+    "description": "Windows or native macOS game compatibility & runtime report"
+  },
+  {
+    "name": "type/feature",
+    "color": "0e8a16",
+    "description": "New feature proposal or architectural RFC"
+  },
+  {
+    "name": "type/perf",
+    "color": "1d76db",
+    "description": "FPS, frame pacing, memory (Jetsam), or thermal optimization"
+  },
+  {
+    "name": "type/build-ci",
+    "color": "5319e7",
+    "description": "Build scripts, deps.lock.json, Release assets, or CI"
+  },
+  {
+    "name": "type/legal-license",
+    "color": "000000",
+    "description": "License verification, attribution, and compliance audit"
+  },
+  {
+    "name": "type/docs",
+    "color": "0075ca",
+    "description": "Documentation, deployment guides, and localization"
+  },
+  {
+    "name": "area/app-ui",
+    "color": "bfdadc",
+    "description": "Main repo App / Core / SwiftUI / Input / Localization"
+  },
+  {
+    "name": "area/deploy-jit",
+    "color": "c2e0c6",
+    "description": "Deployment, code signing, JIT tunnel, and VPN"
+  },
+  {
+    "name": "area/bcd-base",
+    "color": "f9d0c4",
+    "description": "GeekerwanLab/bcd-games (Madeira / D3D12 / MetalFX)"
+  },
+  {
+    "name": "area/wine",
+    "color": "d4c5f9",
+    "description": "GeekerwanLab/wine (ntdll / wineserver / WASAPI)"
+  },
+  {
+    "name": "area/fex",
+    "color": "fef2c0",
+    "description": "GeekerwanLab/fex (ARM64EC / WoW64 / JIT)"
+  },
+  {
+    "name": "area/dxmt",
+    "color": "c5def5",
+    "description": "GeekerwanLab/dxmt (D3D11 / D3D9 / DXGI / HDR10)"
+  },
+  {
+    "name": "area/kosmickrisp",
+    "color": "e99695",
+    "description": "GeekerwanLab/mesa-kosmickrisp (Vulkan / OSMesa)"
+  },
+  {
+    "name": "area/moltenvk",
+    "color": "f7c6c7",
+    "description": "GeekerwanLab/moltenvk (MoltenVK / SPIRV-Cross)"
+  },
+  {
+    "name": "area/dxc",
+    "color": "bfd4f2",
+    "description": "GeekerwanLab/dxc-mingw (DirectXShaderCompiler)"
+  },
+  {
+    "name": "area/mac-runtime",
+    "color": "b4f8c8",
+    "description": "MacLab (tolkara / macos-on-ios / unity-mono / corefx)"
+  },
+  {
+    "name": "priority/p0-blocker",
+    "color": "b60205",
+    "description": "Build blocker, hard crash, or compliance red line"
+  },
+  {
+    "name": "priority/p1-high",
+    "color": "d93f0b",
+    "description": "Major user experience impact"
+  },
+  {
+    "name": "priority/p2-normal",
+    "color": "fbca04",
+    "description": "Standard priority"
+  },
+  {
+    "name": "priority/p3-low",
+    "color": "c5def5",
+    "description": "Low priority / nice-to-have"
+  },
+  {
+    "name": "status/needs-triage",
+    "color": "ededed",
+    "description": "Awaiting maintainer triage"
+  },
+  {
+    "name": "status/needs-info",
+    "color": "d876e3",
+    "description": "Missing logs, build version, or reproduction steps"
+  },
+  {
+    "name": "status/in-progress",
+    "color": "006b75",
+    "description": "Currently being worked on"
+  },
+  {
+    "name": "status/blocked-upstream",
+    "color": "5319e7",
+    "description": "Blocked by an upstream issue or external dependency"
+  },
+  {
+    "name": "status/fixed-awaiting-bump",
+    "color": "0e8a16",
+    "description": "Fixed in dependency fork; awaiting deps.lock.json bump"
+  }
+]
